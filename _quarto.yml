@@ -21,5 +21,5 @@ website:
 format:
   html:
     theme: flatly
-    css: styles.css
+    css: academic-styles.css
     toc: true
