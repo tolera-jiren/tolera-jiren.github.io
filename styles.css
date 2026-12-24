@@ -1,1 +1,34 @@
 /* css styles */
+
+/* Two-row academic website header */
+@media (min-width: 992px) {
+  #quarto-header .navbar-container {
+    display: grid !important;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    row-gap: 8px;
+  }
+
+  #quarto-header .navbar-brand-container {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0 !important;
+  }
+
+  #quarto-header .navbar-brand {
+    font-size: 1.6rem;
+    font-weight: 600;
+  }
+
+  #quarto-search {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  #navbarCollapse {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+    border-top: 1px solid rgba(255,255,255,0.2);
+  }
+}
