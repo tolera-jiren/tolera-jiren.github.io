@@ -1,0 +1,20 @@
+---
+title: "Publications"
+toc: false
+listing:
+  contents: publications-data.yml
+  type: table
+  fields: [year, title, authors, journal]
+  sort: "year desc"
+  filter-ui: true
+  sort-ui: true
+  categories: numbered
+  page-size: 20
+  field-display-names:
+    year: Year
+    title: Publication
+    authors: Authors
+    journal: Journal
+---
+
+[View my ORCID profile](https://orcid.org/0000-0001-5905-1142)
