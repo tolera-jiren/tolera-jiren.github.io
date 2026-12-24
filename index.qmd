@@ -1,0 +1,9 @@
+---
+title: "Welcome"
+---
+
+Welcome to my academic website.
+
+I am Tolera Senbeto Jiren. This website presents my academic
+background, research interests, publications,
+professional activities, and collaborations.
