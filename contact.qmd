@@ -1,0 +1,56 @@
+
+---
+title: "Contact"
+toc: false
+---
+
+```{=html}
+<style>
+#quarto-document-content h2 {
+  color: #24564d;
+  font-weight: 700;
+  border-bottom: 2px solid #24564d;
+  padding-bottom: 8px;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+#quarto-document-content p {
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+</style>
+```
+
+For research collaboration, academic exchange and professional enquiries, please contact me using the details below.
+
+## Contact Details
+
+**Institutional email**
+
+[tolerasenbeto.jiren@zalf.de](mailto:tolerasenbeto.jiren@zalf.de)
+
+**Personal email**
+
+[toles2006@gmail.com](mailto:toles2006@gmail.com)
+
+**Telephone**
+
+[+49 5563 134121](tel:+495563134121)
+
+## Institutional Address
+
+**Tolera Senbeto Jiren, PhD**
+
+[Leibniz Centre for Agricultural Landscape Research (ZALF)](https://www.zalf.de/)  
+Eberswalder Straße 84  
+15374 Müncheberg  
+Germany
+
+## Academic and Professional Profiles
+
+- [Google Scholar](https://scholar.google.com/citations?user=c4_1dNAAAAAJ&hl=en)
+- [ORCID](https://orcid.org/0000-0001-5905-1142)
+- [ResearchGate](https://www.researchgate.net/profile/Tolera-Jiren)
+- [LinkedIn](https://www.linkedin.com/in/tolera-senbeto-jiren-56a16916/)
+- [ZALF Institutional Profile](https://www.zalf.de/en/ueber_uns/mitarbeiter/Pages/jiren_s.aspx)
