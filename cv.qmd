@@ -1,0 +1,224 @@
+
+---
+title: "Curriculum Vitae"
+toc: true
+toc-depth: 2
+toc-location: right
+number-sections: false
+---
+#quarto-document-content p {
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+#quarto-document-content li {
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+
+#TOC #toc-title {
+  font-weight: 700;
+}
+<style>
+#quarto-document-content h2 {
+  color: #24564d;
+  font-weight: 700;
+  border-bottom: 2px solid #24564d;
+  padding-bottom: 8px;
+  margin-top: 36px;
+  margin-bottom: 20px;
+}
+
+#quarto-document-content h3 {
+  font-weight: 650;
+  font-size: 1.15rem;
+  margin-top: 24px;
+}
+
+.cv-name {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #24564d;
+}
+</style>
+
+::: {.cv-name}
+Tolera Senbeto Jiren, PhD
+:::
+
+**Political Ecologist | Institutional Economist | Sustainability Governance Researcher**
+
+I am an interdisciplinary development and environmental social scientist specializing in the governance of social-ecological systems for sustainability. My professional experience spans research, academia, NGOs and nonprofit organizations across Africa, Asia and Europe.
+
+My research focuses on sustainability governance, with particular emphasis on governing interdependencies within social-ecological systems, food system transformation, landscape and agroecological transitions, and human-nature interactions.
+
+## Academic Qualifications
+
+**PhD in Social, Economic and Political Sciences**  
+Leuphana University of Lüneburg, Germany | 2015–2019  
+Magna cum laude
+
+**Erasmus Mundus European Master's Programme in SUTROFOR**  
+2009–2011
+
+**MSc in Tropical Forestry and Management**  
+Dresden University, Germany | 2010–2011  
+Magna cum laude
+
+**MSc in Agricultural Development**  
+University of Copenhagen, Denmark | 2009–2010  
+Magna cum laude
+
+**BSc in Rural Development**  
+Haramaya University, Ethiopia | 2003–2006  
+Summa cum laude, Gold Medal Winner
+
+## Professional Experience
+
+### European Agroecology Partnership
+
+*[Leibniz Centre for Agricultural Landscape Research (ZALF)](https://www.zalf.de/), Müncheberg, Germany*  
+Working Group: Land Use Decisions in the Spatial and System Context (DSC)  
+Institution type: Research institution  
+December 2024–Present
+
+- Contribute to developing monitoring frameworks for agroecological transitions in Europe.
+- Lead a consortium sub-task on the governance and monitoring of agroecological transitions through living labs in Europe.
+
+### Researcher and Consultant, Food Security
+
+*[International Center for Biosaline Agriculture (ICBA)](https://www.biosaline.org/), Dubai, UAE*  
+Programme: Sustainable Natural Resources Management  
+Institution type: International nonprofit research organization  
+February 2023–October 2024
+
+- Led research on the future of food security in marginal environments and agricultural value chain dynamics within global food systems.
+
+### Assistant Professor
+
+*[Haramaya University](https://www.haramaya.edu.et/), Ethiopia*  
+School: Rural Development and Agricultural Innovation  
+Institution type: Academic institution   
+September 2022–January 2023
+
+- Conducted research on sustainability, food security and biodiversity conservation.
+- Taught graduate courses and undertook curriculum development and community engagement.
+
+### Postdoctoral Researcher
+
+*[Leuphana University of Lüneburg](https://www.leuphana.de/en/), Germany*  
+Institute: Social-Ecological Systems Institute (SESI)  
+Institution type: Academic institution 
+December 2019–August 2022 
+
+- Led and implemented a transdisciplinary landscape transition work package addressing food security and biodiversity conservation in Ethiopia.
+
+### Research Fellow
+
+*[Leuphana University of Lüneburg](https://www.leuphana.de/en/), Germany*  
+Institute: Social-Ecological Systems Institute (SESI)  
+Institution type: Academic institution   
+June 2019–November 2019
+
+- Responsible for futures research on human-wildlife coexistence in the Kavango-Zambezi Transfrontier Conservation Area.
+
+### Research Consultant
+
+*Peace Centers for Climate and Social Resilience, Borena Zone, Ethiopia*  
+Institution type: International NGO  
+November 2013–April 2015
+
+- Investigated the intersections of climate change, resource conflicts, rangeland management and pastoral livelihoods to inform strategies for conflict resolution and sustainable pastoral livelihoods.
+
+### Lecturer
+
+*[Haramaya University](https://www.haramaya.edu.et/), Ethiopia*  
+School: Rural Development and Agricultural Innovation  
+Institution type: Academic institution   
+September 2006–July 2009 and November 2011–April 2015
+
+- Taught undergraduate courses and developed curricula in rural development and sustainability.
+- Conducted research on food security and biodiversity conservation and engaged in community outreach.
+
+## Teaching Experience (Selected)
+
+- Development Economics
+- Environment and Sustainable Development
+- Agricultural Knowledge and Innovation Systems (AKIS)
+- Organization, Management and Change
+- Rural Development Policies and Strategies
+
+## Research Methodologies
+
+### Quantitative Social Science Approaches
+
+- Econometric analysis
+- Quantitative social network analysis
+- Statistical data analysis
+
+### Qualitative Social Science Approaches
+
+- Ethnographic research
+- Institutional and policy analysis
+- Stakeholder and governance analysis
+
+### Integrative and Transdisciplinary Approaches
+
+- Transdisciplinary futures research, including participatory scenario planning, landscape visioning and backcasting
+- Systems thinking
+- Community dialogue
+- Citizen science
+
+## Professional Training (Selected)
+
+- Geographic Information Systems and Spatial Analysis using R, Germany.
+- Quantitative Social Network Analysis using R, Michigan State University, USA.
+- Conflict-Sensitive Land Administration, Haramaya University, Ethiopia.
+- Application of Geographic Information Systems in Agriculture, Haramaya University, Ethiopia.
+- Scientific Data Management and Analysis, Haramaya University, Ethiopia.
+- Context Analysis and Do No Harm, USAID-Ethiopia.
+
+## Academic and Technical Skills (Selected)
+
+- Life Cycle Assessment (LCA)
+- Geographic Information Systems (GIS)
+- Quantitative Social Network and Visualization Analysis using R
+- Statistical and econometric analysis using R
+- Environmental analysis
+
+## Participation in Funded Research Projects and Grants (Selected)
+
+**Towards a Sustainable Bioeconomy: A Scenario Analysis for the Jimma Coffee Landscape in Ethiopia**  
+German Federal Ministry of Education and Research (BMBF), 2019–2022.
+
+**Human-Wildlife Coexistence in Namibia**  
+VolkswagenStiftung, 2019.
+
+**Summer School Grant**  
+Leuphana University of Lüneburg, 2016.
+
+**Higher Education Institutions Research Grant**  
+Ethiopian Ministry of Education, 2012.
+
+## Academic-Society Interface
+
+My research bridges academia and society through transdisciplinary knowledge co-production, stakeholder engagement and the translation of scientific findings into societally relevant outcomes. I facilitate dialogue among researchers, policymakers, practitioners and local communities and translate research findings into accessible knowledge products that inform policy, governance and sustainability practices.
+
+**Selected knowledge products**
+
+- Landscape visioning booklets and societally oriented research outputs. [Access the full booklet here](https://books.pensoft.net/books/13390).
+
+## Languages
+
+- Afaan Oromo: Native
+- English: Excellent
+- Amharic: Excellent
+- German: Beginner
+- Arabic: Beginner
+
+## Publications and Academic Profiles
+
+- [Full publication list](publications.qmd)
+- [Google Scholar](https://scholar.google.com/citations?user=c4_1dNAAAAAJ&hl=en)
+- [ORCID](https://orcid.org/0000-0001-5905-1142)
+- [ResearchGate](https://www.researchgate.net/profile/Tolera-Jiren?ev=hdr_xprf)
