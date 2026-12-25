@@ -1,0 +1,162 @@
+
+---
+title: "Research"
+toc: true
+toc-depth: 2
+toc-location: right
+number-sections: false
+---
+
+```{=html}
+<style>
+#quarto-document-content h2 {
+  color: #24564d;
+  font-weight: 700;
+  border-bottom: 2px solid #24564d;
+  padding-bottom: 8px;
+  margin-top: 36px;
+  margin-bottom: 20px;
+}
+
+#quarto-document-content h3 {
+  color: #24564d;
+  font-weight: 650;
+  font-size: 1.15rem;
+  margin-top: 26px;
+}
+
+#quarto-document-content p {
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+#quarto-document-content li {
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+
+#TOC #toc-title {
+  font-weight: 700;
+}
+
+.research-question {
+  background-color: #f1f6f3;
+  border-left: 4px solid #24564d;
+  padding: 18px;
+  margin: 24px 0;
+  color: #24564d;
+  font-weight: 650;
+}
+</style>
+```
+
+## Overarching Research Agenda
+
+Rural landscapes are increasingly undergoing simplification, driven in part by the expansion of industrial agri-food systems. This process can undermine biodiversity, rural livelihoods and social equity while eroding the cultural and relational values associated with landscapes. Addressing these challenges requires sustainable landscape transformations that extend beyond changes in farming practices to encompass agri-food systems as a whole.
+
+Against this background, my overarching research question is:
+
+::: {.research-question}
+How can landscapes be governed and transformed to reconcile multiple social and ecological goals across scales and over time?
+:::
+
+I conceptualize landscapes through four interconnected dimensions:
+
+- **Landscapes are social-ecological spaces**, shaped by interdependencies between people and nature.
+- **Landscapes are telecoupled**, influencing and being influenced by distant social-ecological systems.
+- **Landscapes are dynamic**, connecting historical trajectories, present conditions and possible futures.
+- **Landscapes are lived spaces**, embodying cultural values, identity and sense of place.
+
+I apply a landscape approach through a multi-level governance lens, examining how institutions, policies, discourses and power relations shape landscape dynamics and transformation. My research characterizes existing landscape systems, explores desirable and feasible futures, and identifies transition pathways, including agroecological transitions. I combine qualitative and quantitative social science methods with interdisciplinary, transdisciplinary and place-based approaches.
+
+To translate these insights into practice, I integrate research for development, stakeholder engagement and knowledge co-production to facilitate transformative change towards sustainable landscapes.
+
+## Current Research Project
+
+### European AGROECOLOGY Partnership
+
+*Accelerating Farming Systems Transition: Agroecology Living Labs and Research Infrastructures*
+
+*[Leibniz Centre for Agricultural Landscape Research (ZALF)](https://www.zalf.de/), Germany*
+
+My current research within the partnership focuses on:
+
+- Developing frameworks for monitoring agroecological transitions in Europe.
+- Leading a consortium sub-task on the governance and monitoring of agroecological transitions through living labs.
+
+[ZALF Project Profile](https://www.zalf.de/en/forschung_lehre/projekte/Pages/details.aspx?iddp=2415) | [European AGROECOLOGY Partnership](https://www.agroecologypartnership.eu/en)
+
+## Guiding Research Questions
+
+### 1. Social-ecological dynamics
+
+How do human-nature interactions shape landscapes, and how can trade-offs and synergies among food security, biodiversity conservation and livelihoods be governed?
+
+*Selected projects and publications:*
+
+- [The governance of land use strategies: Institutional and social dimensions of land sparing and land sharing](https://doi.org/10.1111/conl.12429).
+- [Integrating food security and biodiversity governance: A multi-level social network analysis in Ethiopia](https://doi.org/10.1016/j.landusepol.2018.07.014).
+
+### 2. Telecoupling and global-local interdependencies
+
+How do distant interactions shape local landscape dynamics and sustainability outcomes, and how do local changes influence distant systems?
+
+*Selected projects and publications:*
+
+- [A multi-level assessment of changes in stakeholder constellations, interest and influence on ecosystem services under different landscape scenarios in southwestern Ethiopia](https://doi.org/10.1371/journal.pstr.0000012).
+
+### 3. Landscape dynamics and futures
+
+How have landscapes evolved, which futures are desirable and feasible, for whom, and what pathways can connect present conditions with envisaged futures?
+
+*Selected projects and publications:*
+
+- [Reconciling food security and biodiversity conservation: Participatory scenario planning in southwestern Ethiopia](https://doi.org/10.5751/ES-11681-250324).
+- [Co-designing futures: A foresight approach to envisioning sustainable landscapes](https://doi.org/10.1080/26395916.2026.2700208).
+- [Landscape visioning booklet](https://books.pensoft.net/books/13390).
+
+### 4. Landscape values, cultural identity and development
+
+How do cultural values, identity and sense of place shape human-landscape relationships, land-use decisions and development trajectories?
+
+*Selected projects and publications:*
+
+- [The erosion of relational values resulting from landscape simplification](https://doi.org/10.1007/s10980-020-01012-w).
+
+### 5. Multi-level landscape governance
+
+How do institutions, policies, discourses and power relations shape landscape development, and how can governance bridge global sustainability goals and local practices?
+
+*Selected projects and publications:*
+
+- [Alternative discourses around the governance of food security: A case study from Ethiopia](https://doi.org/10.1016/j.gfs.2019.100338).
+- [Governance challenges at the interface of food security and biodiversity conservation: A multi-level case study from Ethiopia](https://doi.org/10.1007/s00267-021-01432-7).
+- [A leverage points perspective on institutions for food security in a smallholder-dominated landscape in southwestern Ethiopia](https://doi.org/10.1007/s11625-021-00936-9).
+
+### 6. Landscape and agroecological transitions
+
+What governance conditions enable place-based landscape and agroecological transitions, and how can multi-stakeholder platforms, living labs and science-society interactions facilitate and monitor transformative change?
+
+*Selected projects and publications:*
+
+- [Contested transition pathways in pastoral landscapes: Stakeholder perspectives on agroecology](https://doi.org/10.1016/j.agsy.2026.104850).
+
+## Participation in Selected Recent Research Projects
+
+### Resilient Agrifood Dynamism through Evidence Based Policies (READY)
+
+*[International Center for Biosaline Agriculture (ICBA)](https://www.biosaline.org/), UAE*
+
+[About the Project](https://www.biosaline.org/projects/resilient-agrifood-dynamism-through-evidence-based-policies-ready)
+
+### Towards a Sustainable Bioeconomy: A Scenario Analysis for the Jimma Coffee Landscape in Ethiopia (ETH-Coffee)
+
+*[Leuphana University of Lüneburg](https://www.leuphana.de/en/), Germany*
+
+[About the Project](https://www.leuphana.de/en/institutes/sesi/research-projects/eth-coffee.html)
+
+### Identifying Social-Ecological System Properties Benefiting Biodiversity and Food Security (SESyP)
+
+*[Leuphana University of Lüneburg](https://www.leuphana.de/en/), Germany*
+
+[About the Project](https://fis.leuphana.de/en/projects/identifying-social-ecological-system-properties-benefiting-biodiv/)
