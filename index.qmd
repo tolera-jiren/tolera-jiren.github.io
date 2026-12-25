@@ -1,14 +1,170 @@
+
 ---
-title: "Tolera Senbeto Jiren, PhD"
+title: "Home"
+toc: false
+page-layout: full
+description: "Academic website of Tolera Senbeto Jiren, PhD. Research on sustainability governance, landscape transformation and agroecological transitions."
 ---
 
-Welcome to my academic website.
+```{=html}
+<style>
+#title-block-header {
+  display: none;
+}
 
-I am Tolera Senbeto Jiren. This website presents my academic
-background, research interests, publications,
-professional activities, and collaborations.
+.academic-home {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 25px 12px;
+  text-align: center;
+}
 
-## Academic profiles
+.home-photo {
+  width: 190px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
 
-- [ORCID](https://orcid.org/0000-0001-5905-1142)
-- [Google Scholar](https://scholar.google.com/citations?user=c4_1dNAAAAAJ&hl=en)
+.academic-home h1 {
+  color: #24564d;
+  font-size: clamp(1.9rem, 4vw, 2.7rem);
+  font-weight: 700;
+}
+
+.home-profession {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.home-affiliation {
+  margin-bottom: 30px;
+}
+
+.home-research {
+  padding: 24px 0;
+  border-top: 1px solid #d8e3dd;
+  border-bottom: 1px solid #d8e3dd;
+}
+
+.home-research h2 {
+  color: #24564d;
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.home-research p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 30px 0;
+}
+
+.home-card {
+  display: block;
+  text-align: left;
+  padding: 24px;
+  border: 1px solid #d8e3dd;
+  border-radius: 8px;
+  color: #24564d;
+  text-decoration: none;
+}
+
+.home-card:hover {
+  background-color: #f1f6f3;
+  border-color: #24564d;
+  text-decoration: none;
+}
+
+.home-card strong {
+  display: block;
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+}
+
+.home-card span {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.home-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 20px;
+  padding: 15px 0;
+}
+
+@media (max-width: 600px) {
+  .home-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+
+<div class="academic-home">
+
+  <img src="photo_linkedin.jpeg" class="home-photo"
+       alt="Tolera Senbeto Jiren">
+
+  <h1>Tolera Senbeto Jiren, PhD</h1>
+
+  <p class="home-profession">
+  Sustainability Governance Researcher
+</p>
+
+  <p class="home-affiliation">
+    <a href="https://www.zalf.de/">
+      Leibniz Centre for Agricultural Landscape Research (ZALF)
+    </a>, Germany
+  </p>
+
+  <div class="home-research">
+  <h2>Explore More</h2>
+</div>
+    <h2>Researching Governance for Sustainable Landscapes</h2>
+    <p>
+      My research examines how landscapes can be governed and transformed to reconcile multiple social and ecological goals across scales and over time.
+    </p>
+  </div>
+
+  <div class="home-grid">
+
+  <a href="about.html" class="home-card">
+    <strong><i class="bi bi-person-circle"></i> About</strong>
+    <span>Academic profile and research interests</span>
+  </a>
+
+  <a href="research.html" class="home-card">
+    <strong><i class="bi bi-globe2"></i> Research</strong>
+    <span>Research agenda and projects</span>
+  </a>
+
+  <a href="publications.html" class="home-card">
+    <strong><i class="bi bi-book"></i> Publications</strong>
+    <span>Scientific research outputs</span>
+  </a>
+
+  <a href="cv.html" class="home-card">
+    <strong><i class="bi bi-file-earmark-text"></i> Curriculum Vitae</strong>
+    <span>Qualifications and professional experience</span>
+  </a>
+
+</div>
+
+  <div class="home-links">
+    <a href="https://scholar.google.com/citations?user=c4_1dNAAAAAJ&amp;hl=en">Google Scholar</a>
+    <a href="https://orcid.org/0000-0001-5905-1142">ORCID</a>
+    <a href="https://www.researchgate.net/profile/Tolera-Jiren">ResearchGate</a>
+    <a href="https://www.linkedin.com/in/tolera-senbeto-jiren-56a16916/">LinkedIn</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+</div>
+```
