@@ -128,11 +128,6 @@ description: "Academic website of Tolera Senbeto Jiren, PhD. Research on sustain
   <div class="home-research">
   <h2>Explore More</h2>
 </div>
-    <h2>Researching Governance for Sustainable Landscapes</h2>
-    <p>
-      My research examines how landscapes can be governed and transformed to reconcile multiple social and ecological goals across scales and over time.
-    </p>
-  </div>
 
   <div class="home-grid">
 
