@@ -35,11 +35,14 @@ I am an interdisciplinary development and environmental social scientist special
 
 ## Research Interests
 
-- Sustainability governance
-- Governance of interdependencies within social-ecological systems
+- Multi-level governance and landscape transformation
 - Food system transformation
-- Landscape and agroecological transitions
-- Human-nature interactions
+- Agroecological transitions
+- Human-nature interactions and social-ecological interdependencies
+- Telecoupling and global-local interdependencies
+- Transdisciplinary futures research
+
+[Explore my research agenda](research.qmd).
 
 ## Current Research
 
