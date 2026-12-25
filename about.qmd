@@ -1,5 +1,77 @@
+
 ---
-title: "About"
+title: "Tolera Senbeto Jiren, PhD"
+image: photo_linkedin.jpeg
+toc: false
+page-layout: full
+about:
+  template: trestles
+  image-width: 15em
+  image-shape: rounded
+  links:
+    - icon: mortarboard
+      text: Google Scholar
+      href: "https://scholar.google.com/citations?user=c4_1dNAAAAAJ&hl=en"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0001-5905-1142"
+    - icon: journal-text
+      text: ResearchGate
+      href: "https://www.researchgate.net/profile/Tolera-Jiren"
+    - icon: linkedin
+      text: LinkedIn
+      href: "https://www.linkedin.com/in/tolera-senbeto-jiren-56a16916/"
+    - icon: building
+      text: ZALF Profile
+      href: "https://www.zalf.de/en/ueber_uns/mitarbeiter/Pages/jiren_s.aspx"
+    - icon: envelope
+      text: Email
+      href: "mailto:tolerasenbeto.jiren@zalf.de"
 ---
 
-About this site
+**Political Ecologist | Institutional Economist | Sustainability Governance Researcher**
+
+I am an interdisciplinary development and environmental social scientist specializing in the governance of social-ecological systems for sustainability. My professional experience spans research, academia, international NGOs and nonprofit research organizations across Africa, Asia and Europe.
+
+## Research Interests
+
+- Sustainability governance
+- Governance of interdependencies within social-ecological systems
+- Food system transformation
+- Landscape and agroecological transitions
+- Human-nature interactions
+
+## Current Research
+
+I currently work at the [Leibniz Centre for Agricultural Landscape Research (ZALF)](https://www.zalf.de/), Germany, within the [European Agroecology Partnership](https://www.agroecologypartnership.eu/en).
+
+- Developing frameworks for monitoring agroecological transitions in Europe.
+- Leading a consortium sub-task on the governance and monitoring of agroecological transitions through living labs.
+
+## Research Approach
+
+My research integrates systems thinking, multi-level governance, political ecology, institutional economics and resilience thinking through:
+
+- Quantitative and qualitative social science approaches
+- Interdisciplinary and transdisciplinary research
+- Participatory futures methods
+- Stakeholder engagement and knowledge co-production
+
+## Professional Background
+
+I have held research and academic positions at ZALF, Leuphana University of Lüneburg, Haramaya University and the International Center for Biosaline Agriculture.
+
+[View my full academic CV](cv.qmd).
+
+## Contact
+
+**Institutional email:** [tolerasenbeto.jiren@zalf.de](mailto:tolerasenbeto.jiren@zalf.de)
+
+**Personal email:** [toles2006@gmail.com](mailto:toles2006@gmail.com)
+
+**Phone:** [+49 5563 134121](tel:+495563134121)
+
+**Institutional address:**  
+Leibniz Centre for Agricultural Landscape Research (ZALF)  
+Eberswalder Straße 84  
+15374 Müncheberg, Germany
